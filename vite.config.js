@@ -9,7 +9,8 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, "index.html"),
         colophon: resolve(__dirname, "colophon/index.html"),
-        now: resolve(__dirname, "now/index.html")
+        now: resolve(__dirname, "now/index.html"),
+        stardew: resolve(__dirname, "stardew/index.html")
       },
       output: {
         entryFileNames: "assets/[name]-[hash].js",
