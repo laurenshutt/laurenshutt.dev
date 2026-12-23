@@ -249,21 +249,31 @@
                                 background-image: var(--thumb), url("/img/mods/starblue.png");
                                 background-size: cover;
                                 background-position: center;
-                                margin: 20px 0;
+                                margin: 0 0 15px;
+                            }
+                            .terrain > div:first-child {
+                                background-color:white;
+                                padding:10px;
                             }
                             .terrain h4 {
                                 line-height: 1.5;
+                                margin-bottom: 5px;
+                            }
+                            .terrain p {
+                                padding-bottom: 0;
                             }
                         </style>
                         <div style="display:grid;grid-template-columns: 1fr 1fr 1fr;gap:20px;width: calc(100% + 60px);left: -30px;position: relative;">
                             <div class="terrain">
                                 <div style="--thumb: url('/img/mods/eemies-bees.webp')"></div>
-                                <h4>
-                                    [Custom Critters] Eemie’s Bees
-                                </h4>
-                                <p>
-                                    Gives bee houses a chance of spawning little bees around them.
-                                </p>
+                                <div>
+                                    <h4>
+                                        [Custom Critters] Eemie’s Bees
+                                    </h4>
+                                    <p>
+                                        Gives bee houses a chance of spawning little bees around them.
+                                    </p>
+                                </div>
                             </div>
                             <div class="terrain">
                                 <div style="--thumb: url('/img/mods/better-critters.png')"></div>
@@ -291,6 +301,9 @@
                                 <p>
                                     Replaces vanilla trees.
                                 </p>
+                                <a href="https://www.nexusmods.com/stardewvalley/mods/14097" target="_blank">
+                                    Nexus Mods
+                                </a>
                             </div>
                             <div class="terrain">
                                 <div></div>
