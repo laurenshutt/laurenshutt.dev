@@ -1,12 +1,4 @@
 
-/* Inner-page heading identity. style.css used to give every h1/h2 the pixel font and these
-   colours as element defaults; the August component rewrite narrowed that block to a reset,
-   because every heading on the homepage now carries its own class. The inner pages write bare
-   <h1>/<h2> inside <article>, so they lost it. Restored here, scoped to these pages, rather
-   than reinstating global element defaults that would reach back into the homepage.
-   --purple-400 is #c25394 and --gold-500 is #dea285 — the exact values the old
-   --lighter-purple and --gold tokens held. */
-
 .🐱lsdev {
     /* Declared directly here because .🐱lsdev IS the <html> element. Nesting `html, body { … }`
        inside it would compile to a descendant selector, which can never match <html>, and
