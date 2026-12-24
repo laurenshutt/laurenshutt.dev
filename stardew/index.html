@@ -255,8 +255,10 @@
                                 border-top-left-radius: 20px;
                                 border-top-right-radius: 20px;
                                 height:100%;
+                                overflow:hidden;
 
                             }
+
                             .terrain > div:first-child {
                                 aspect-ratio: 16/9;
                                 background-image: var(--thumb), url("/img/mods/starblue.png");
@@ -264,7 +266,11 @@
                                 background-position: center;
                                 border-top-left-radius: 20px;
                                 border-top-right-radius: 20px;
+                                transition: transform .2s ease;
                             }
+                            a:has( > terrain):hover .terrain > div:first-child {
+                                transform: scale(1.1);
+                            }   
                             
                             .terrain > div:nth-child(2) {
                                 background-color:white;
