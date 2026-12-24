@@ -249,7 +249,11 @@
                             .terrain {
                                 border-bottom-left-radius: 10px;
                                 border-bottom-right-radius: 10px;
-                                box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 48px;;
+                                box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 48px;
+                                display:flex;
+                                flex-direction:column;
+                                border-top-left-radius: 20px;
+                                border-top-right-radius: 20px;
                             }
                             .terrain > div:first-child {
                                 aspect-ratio: 16/9;
@@ -266,6 +270,8 @@
                                 border-bottom-left-radius: 10px;
                                 border-bottom-right-radius: 10px;
                                 color: var(--💾lsdev-black);
+                                height:100%;
+                                flex-grow:1;
                             }
                             .terrain h4 {
                                 line-height: 1.5;
